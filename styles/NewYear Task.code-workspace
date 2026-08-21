@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../Web developer portfolio"
+		},
+		{
+			"path": "../../new-year-offer-resources"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "NewYear Task"
+	}
+}
