@@ -1,3 +1,6 @@
+
+
+
 .merriweather-normal{
   font-family: "Merriweather", serif;
   font-optical-sizing: auto;
@@ -215,5 +218,78 @@ text-decoration: none;
    
 }
 
+/*5th. banner*/
+.left-subtitle
+{
+   font-size: 24px;
+   color:#FF0000; 
+}
+.left-title{
+    font-size: 48px;
+    color:#070211;
+}
+/**shared text*/
+.left-details{
+    color:#070211;
+    font-size: 20px;
+    width:393px;
+
+}
+.right-banner img{
+   
+    width: 120px;   /* ব্যাজ ছবিটির সাইজ ছোট করে ফ্রেমের মাপে আনা হলো */
+    height: auto;
+    display: block;
+}
 
 
+
+.fifth-img img {
+    border: 10px solid red;
+    border-radius: 100%;
+    padding: 30px;
+    width: 364.84px;
+    height:364.84px;
+
+}
+.fifth-img{
+  
+}
+
+ 
+.right-title{
+    font-size: 48px;
+    font-weight: 700;
+    color:#FF0000;
+    margin: 0;
+}
+
+.right-details{
+      color:#070211;
+    font-size: 20px;
+    width: 276px;
+    height:auto;
+    
+    margin: 10px 0 15px 0; /* Top: 10px, Right: 0, Bottom: 15px, Left: 0 */
+}
+   
+
+
+.five-banner{
+    display: flex;
+   margin-right:140px;
+    align-items:center;
+    justify-content:space-between;
+    width: 1320px;
+    height: 463px;
+    margin:0 auto;
+   
+
+
+}
+.five-container{
+    margin-left:50px auto;
+}
+.right-banner img{
+    margin-top: 0px;
+}
